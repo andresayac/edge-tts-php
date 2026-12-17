@@ -2,7 +2,7 @@
 
 The version numbers follow the Node.js package [`@andresaya/edge-tts`](https://github.com/andresayac/edge-tts): the same number means the same features.
 
-## Unreleased
+## 1.9.2
 
 ### Fixed
 - Headers and `Sec-MS-GEC-Version` match Edge 159 (`1-159.0.4402.55`).
