@@ -99,6 +99,8 @@ class EdgeTTS
         for ($attempt = 0; ; $attempt++) {
             $url = $this->voicesUrl
                 . '?TrustedClientToken=' . Constants::TRUSTED_CLIENT_TOKEN
+                // NOTE: api.msedgeservices.com reads the token from here; speech.platform.bing.com ignores it.
+                . '&Ocp-Apim-Subscription-Key=' . Constants::TRUSTED_CLIENT_TOKEN
                 . '&Sec-MS-GEC=' . Protocol::secMsGec()
                 . '&Sec-MS-GEC-Version=' . $this->secMsGecVersion;
             [$status, $headers, $body] = $this->httpGet(

@@ -6,6 +6,7 @@ The version numbers follow the Node.js package [`@andresaya/edge-tts`](https://g
 
 ### Fixed
 - Headers and `Sec-MS-GEC-Version` match Edge 159 (`1-159.0.4402.55`).
+- `voicesUrl` can point at `https://api.msedgeservices.com/tts/cognitiveservices/voices/list`, the voice list Edge 159 uses; it answered 403 because it reads the token from `Ocp-Apim-Subscription-Key`. The default stays on `speech.platform.bing.com`.
 
 ## 1.9.1
 

@@ -406,6 +406,7 @@ class EdgeTTSTest extends TestCase
         $request = $tts->voiceRequests[0];
         parse_str((string) parse_url($request['url'], PHP_URL_QUERY), $query);
         $this->assertSame(Constants::TRUSTED_CLIENT_TOKEN, $query['TrustedClientToken']);
+        $this->assertSame(Constants::TRUSTED_CLIENT_TOKEN, $query['Ocp-Apim-Subscription-Key']);
         $this->assertMatchesRegularExpression('/^[0-9A-F]{64}$/', $query['Sec-MS-GEC']);
         $this->assertSame('identity', $request['headers']['Accept-Encoding']);
         $this->assertArrayHasKey('Sec-CH-UA', $request['headers']);
