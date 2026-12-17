@@ -12,9 +12,9 @@ class Constants
     public const WSS_URL = 'wss://api.msedgeservices.com/tts/cognitiveservices/websocket/v1';
     public const VOICES_URL = 'https://speech.platform.bing.com/consumer/speech/synthesize/readaloud/voices/list';
 
-    public const CHROMIUM_FULL_VERSION = '155.0.0.0';
-    public const CHROMIUM_MAJOR_VERSION = '155';
-    public const SEC_MS_GEC_VERSION = '1-155.0.4283.45';
+    public const CHROMIUM_FULL_VERSION = '159.0.0.0';
+    public const CHROMIUM_MAJOR_VERSION = '159';
+    public const SEC_MS_GEC_VERSION = '1-159.0.4402.55';
 
     public const USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/'
         . self::CHROMIUM_FULL_VERSION . ' Safari/537.36 Edg/' . self::CHROMIUM_FULL_VERSION;
@@ -44,7 +44,7 @@ class Constants
     ];
 
     public const VOICE_HEADERS = [
-        'Sec-CH-UA' => '"Microsoft Edge";v="' . self::CHROMIUM_MAJOR_VERSION . '", "Chromium";v="' . self::CHROMIUM_MAJOR_VERSION . '", "Not(A:Brand";v="24"',
+        'Sec-CH-UA' => '"Microsoft Edge";v="' . self::CHROMIUM_MAJOR_VERSION . '", "Not/A)Brand";v="8", "Chromium";v="' . self::CHROMIUM_MAJOR_VERSION . '"',
         'Sec-CH-UA-Mobile' => '?0',
         'Sec-CH-UA-Platform' => '"Windows"',
         'Accept' => '*/*',
