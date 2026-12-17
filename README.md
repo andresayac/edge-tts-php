@@ -102,6 +102,8 @@ $tts = new EdgeTTS([
 
 A misspelled option throws `InvalidArgumentException`.
 
+The defaults match Edge 159. Edge 159 reads the voice list from `https://api.msedgeservices.com/tts/cognitiveservices/voices/list`, and since 1.9.2 `voicesUrl` can point there too. The default stays on `speech.platform.bing.com` because the new list describes the voices differently: other `VoiceTag` values, often empty, and names such as "Andrew Multilingual" instead of "AndrewMultilingual".
+
 ### Voices
 
 ```php
@@ -265,7 +267,7 @@ A machine whose clock is off by more than a few minutes is refused by the servic
 
 ## Upgrading
 
-Version 1.7 stopped working when Microsoft moved the service to a new endpoint; 1.8.3 and later use the new one. What changed in each version, and what to look at when upgrading, is in the [CHANGELOG](CHANGELOG.md).
+Version 1.7 stopped working when Microsoft moved the service to a new endpoint; 1.8.3 and later use the new one. 1.9.2 updates the headers to Edge 159 without changing the API. What changed in each version, and what to look at when upgrading, is in the [CHANGELOG](CHANGELOG.md).
 
 ## Examples
 
